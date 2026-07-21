@@ -1,0 +1,6 @@
+{
+  "name": "Markets Overview",
+  "description": "A professional financial markets dashboard tracking stocks, crypto, forex, and indices with real-time simulations, interactive sparklines, and latest financial news.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
